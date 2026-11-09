@@ -85,3 +85,10 @@ The app checks the file too: if the download fails or the file looks
 wrong, it keeps the prices it has.
 
 Run the check yourself with `python validate.py fuel_prices.json`.
+
+## Privacy policy
+
+`site/privacy.html` is the app's privacy policy, published with the prices at
+https://nicos0351.github.io/tank-tracking-data/privacy.html. Google Play links to
+it. Update it, and its date, before the app collects anything new.
+

@@ -1,4 +1,4 @@
-name: Publish fuel_prices.json
+name: Publish fuel_prices.json and the privacy policy
 
 # Publishes fuel_prices.json to
 # https://nicos0351.github.io/tank-tracking-data/fuel_prices.json
@@ -40,8 +40,9 @@ jobs:
         run: |
           mkdir _site
           cp fuel_prices.json _site/fuel_prices.json
+          cp site/* _site/
           touch _site/.nojekyll
-          printf '<!doctype html><meta charset="utf-8"><title>Tank &amp; Tracking data</title><p>Monthly fuel prices for the Tank &amp; Tracking app: <a href="fuel_prices.json">fuel_prices.json</a></p>\n' > _site/index.html
+          printf '<!doctype html><meta charset="utf-8"><title>Tank &amp; Tracking data</title><p>Monthly fuel prices for the Tank &amp; Tracking app: <a href="fuel_prices.json">fuel_prices.json</a></p><p><a href="privacy.html">Privacy policy</a></p>\n' > _site/index.html
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
