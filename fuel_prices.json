@@ -1,12 +1,17 @@
 {
   "format": 1,
-  "dataVersion": 1,
-  "updated": "2026-11-04",
+  "dataVersion": 2,
+  "updated": "2026-12-01",
   "changes": [
     {
       "version": 1,
       "date": "2026-11-04",
       "summary": "October and November 2026 fuel prices."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-01",
+      "summary": "December 2026 prices: petrol down R3.52 a litre, diesel down about 48c to 94c."
     }
   ],
   "tables": [
@@ -30,6 +35,19 @@
       "sources": [
         "https://businesstech.co.za/news/energy/882296/here-is-the-official-petrol-price-for-november-8/",
         "https://stuff.co.za/2026/11/03/november-2026-official-fuel-prices-diesel-r1-20-l-cut/"
+      ]
+    },
+    {
+      "effectiveFrom": "2026-12-02",
+      "petrol": {
+        "93": {"inland": 26.35, "coastal": 25.56},
+        "95": {"inland": 26.72, "coastal": 25.85}
+      },
+      "dieselWholesaleChange": {"50ppm": -0.94, "500ppm": -0.48},
+      "sources": [
+        "https://www.gov.za/news/media-statements/minister-gwede-mantashe-announces-adjustment-fuel-prices-effective-2-1",
+        "https://stuff.co.za/2026/12/01/december-fuel-prices-massive-r3-l-petrol-price-cut/",
+        "https://www.carmag.co.za/news/industry-news/december-2026-fuel-prices-petrol-drop-more-than-r3-50-litre/"
       ]
     }
   ]
